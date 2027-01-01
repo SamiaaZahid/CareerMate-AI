@@ -1,5 +1,7 @@
 # **CareerMate AI**
 
+![License: MIT](https://img.shields.io/badge/License-MIT-1f6feb?style=flat-square) ![Framework: Flutter](https://img.shields.io/badge/Framework-Flutter-02569b?style=flat-square) ![Database: Supabase](https://img.shields.io/badge/Database-Supabase-3ecf8e?style=flat-square) ![AI: Gemini API](https://img.shields.io/badge/AI-Gemini%20API-4285f4?style=flat-square)
+
 ## **Overview**
 
 **CareerMate AI** is a mobile application designed to help students and learners navigate their career journey with ease. From building a professional resume to discovering the right internships and scholarships, CareerMate AI acts as an all-in-one career companion powered by AI.
